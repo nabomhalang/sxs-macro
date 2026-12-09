@@ -1,0 +1,11 @@
+# 돌리면 생기는 파일
+macro.log
+status.json
+status.json.tmp
+STOP
+SNAP
+snap.png
+frames/
+
+# 편집 도구가 만드는 폴더
+.claude/
